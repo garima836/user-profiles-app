@@ -1,38 +1,33 @@
-.App {
-  text-align: center;
+
+body { margin:0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.app-layout { min-height:100vh; }
+.app-header { display:flex; align-items:center; justify-content:space-between; background:#001529; color:#fff; padding: 0 24px; }
+.logo { color:#fff; font-weight:700; font-size:18px }
+.header-actions { display:flex; align-items:center; gap:12px }
+.center-spin { display:flex; justify-content:center; align-items:center; min-height:40vh }
+.profile-card { transition: box-shadow .2s, transform .08s; }
+.profile-card:hover { transform: translateY(-4px); }
+.profile-card .card-inner { display:flex; gap:12px; align-items:center }
+.card-meta .card-title { margin:0 }
+.card-meta .card-sub { color: rgba(0,0,0,0.45) }
+.card-row { display:flex; gap:8px; align-items:center; margin-top:6px }
+.card-footer { display:flex; justify-content:space-between; margin-top:12px; }
+.selected { box-shadow: 0 0 0 2px rgba(24,144,255,0.12); border-color: #1890ff; }
+.detail-panel { background:#fff; padding:16px; border-radius:6px; box-shadow: 0 2px 8px rgba(0,0,0,0.06) }
+.detail-header { display:flex; gap:12px; align-items:center }
+.detail-meta { margin-left:8px }
+.detail-row { display:flex; gap:8px; align-items:center; margin-top:4px }
+.small { font-size:12px }
+.addr { color: rgba(0,0,0,0.65) }
+.company { color: rgba(0,0,0,0.45) }
+
+/* Responsive tweaks */
+@media (max-width: 991px){
+  .detail-panel { display:none }
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+/* Card spacing on small screens */
+.ant-card { border-radius:8px }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+/* Modal tweaks */
+.ant-modal-content { border-radius:8px }
